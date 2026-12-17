@@ -1,0 +1,12 @@
+﻿Scenario,Order,Enabled,Covariate,Future_File,History_File,Sheet,Header_Row,Interpolation,Transform,Scale,History_Policy
+Baseline,1,TRUE,,,,,1,linear,identity,1,allow_missing
+SSP1_Population_GDP,2,TRUE,Population,PROJ_POP_Total_Total_SSP1_SSPDB.csv,,,1,linear,identity,1,allow_missing
+SSP1_Population_GDP,2,TRUE,GDP_per_capita,PROJ_GDP_per_Capita_2017_SSP1_SSPDB.csv,HIST_GDP_per_capita.csv,,1,linear,identity,1,allow_missing
+SSP2_Population_GDP,3,TRUE,Population,PROJ_POP_Total_Total_SSP2_SSPDB.csv,,,1,linear,identity,1,allow_missing
+SSP2_Population_GDP,3,TRUE,GDP_per_capita,PROJ_GDP_per_Capita_2017_SSP2_SSPDB.csv,HIST_GDP_per_capita.csv,,1,linear,identity,1,allow_missing
+SSP3_Population_GDP,4,TRUE,Population,PROJ_POP_Total_Total_SSP3_SSPDB.csv,,,1,linear,identity,1,allow_missing
+SSP3_Population_GDP,4,TRUE,GDP_per_capita,PROJ_GDP_per_Capita_2017_SSP3_SSPDB.csv,HIST_GDP_per_capita.csv,,1,linear,identity,1,allow_missing
+SSP4_Population_GDP,5,TRUE,Population,PROJ_POP_Total_Total_SSP4_SSPDB.csv,,,1,linear,identity,1,allow_missing
+SSP4_Population_GDP,5,TRUE,GDP_per_capita,PROJ_GDP_per_Capita_2017_SSP4_SSPDB.csv,HIST_GDP_per_capita.csv,,1,linear,identity,1,allow_missing
+SSP5_Population_GDP,6,TRUE,Population,PROJ_POP_Total_Total_SSP5_SSPDB.csv,,,1,linear,identity,1,allow_missing
+SSP5_Population_GDP,6,TRUE,GDP_per_capita,PROJ_GDP_per_Capita_2017_SSP5_SSPDB.csv,HIST_GDP_per_capita.csv,,1,linear,identity,1,allow_missing

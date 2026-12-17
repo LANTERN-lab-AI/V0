@@ -1,0 +1,2 @@
+﻿Scenario,Order,Enabled,Covariate,Future_File,History_File,Sheet,Header_Row,Interpolation,Transform,Scale,History_Policy
+Baseline,1,TRUE,,,,,1,linear,identity,1,allow_missing

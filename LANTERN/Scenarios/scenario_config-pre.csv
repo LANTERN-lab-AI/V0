@@ -1,0 +1,5 @@
+﻿Scenario,Order,Enabled,Covariate,Future_File,History_File,Sheet,Header_Row,Interpolation,Transform,Scale,History_Policy
+Baseline,1,TRUE,,,,,1,linear,identity,1,allow_missing
+SSP1_Population,2,TRUE,Population,PROJ_POP_Total_Total_SSP1_SSPDB.csv,,,1,linear,identity,1,allow_missing
+SSP1_Population_GDP,3,TRUE,Population,PROJ_POP_Total_Total_SSP1_SSPDB.csv,,,1,linear,identity,1,allow_missing
+SSP1_Population_GDP,3,TRUE,GDP_per_capita,PROJ_GDP_per_Capita_2017_SSP1_SSPDB.csv,,,1,linear,identity,1,allow_missing

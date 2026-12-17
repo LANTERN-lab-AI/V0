@@ -1,0 +1,49 @@
+COUNTRY-SECTOR PIPELINE AND ACTIVITY-FACTOR UPDATE
+
+COUNTRY-SECTOR PIPELINES: after replacing the code, run
+    python main.py upgrade-config
+or run upgrade_country_config.py once in PyCharm. A backup is saved before the
+two sector pipeline columns are added to your current country_config.xlsx.
+Choose LULUCF_Pipeline and Agriculture_Pipeline separately, then run main.py.
+See COUNTRY_SECTOR_PIPELINES.md. This package does not replace your input files.
+
+OUTPUT LAYOUT: the four requested summary/component/gas tabs go to the main
+workbook. All remaining tabs go to the _details workbook. See
+OUTPUT_WORKBOOK_SPLIT.md. LULUCF_Activity_Factors leads the details workbook.
+Component_Name is added immediately after Component_ID using the mapping name.
+Replace the matching code files in your LANTERN folder and rerun main.py.
+
+LATEST: zero-factor bounds and independent P50 calculations are corrected.
+Historical_and_all_forecast_reg omits detailed V4:: variables, retaining
+calculated category/national totals. See ZERO_FACTOR_AND_OUTPUT_UPDATE.md.
+Keep the new activity_math.py alongside main.py and replace the other code
+files in this patch. Rerun main.py to regenerate the workbook.
+
+Extract this patch into the LANTERN folder containing your main.py, replacing
+matching code/documentation files. It does not contain country_config.xlsx,
+scenario settings, lulucf_pool_config.xlsx or inventory/covariate input files.
+Keep those existing files. Keep your existing lulucf_activity_config.csv beside
+the resolved pool-mapping workbook (normally beside main.py). This code-only
+precision correction does not contain or overwrite that CSV. If absent, the
+code uses the documented defaults and exports their effective mapping.
+
+This corrected patch contains ALL Python runtime modules, including
+pool_supplements.py, so it does not depend on a previously installed code patch.
+All runtime .py files belong in the same folder as main.py.
+
+The current patch also fixes missing AUS totals caused by numerical quantile
+crossings. See AUS_TOTAL_FIX.md and rerun main.py to regenerate the output.
+
+Run main.py as before. For an unconditional Australia test using the separate
+pipeline choices in your workbook:
+    python main.py run --single-run --only AUS
+
+Omit --v4-countries when using different sector routes: that legacy option
+overrides the country-wide selection for the sectors listed in Sectors.
+
+In the resulting workbook, inspect LULUCF_Activity_Factors for the historical and
+forecast activity and factor used for each component. Those columns also appear
+beside the converted contributions in LULUCF_Pool_Components.
+
+HWP and CH4/N2O retain direct projections. See ACTIVITY_FACTOR_GUIDE.md for the
+method, activity selectors, output columns, exceptions and uncertainty meaning.

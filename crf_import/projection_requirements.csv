@@ -1,0 +1,9 @@
+Enabled,ISO3,Name,Sector,Table,Input_row,Input_column,Unit,Allow_NO
+True,*,forest land area,LULUCF,Table4.A,4.A. Total forest land,Total area,kha,True
+True,*,cropland area,LULUCF,Table4.B,4.B. Total cropland,Total area,kha,True
+True,*,grassland area,LULUCF,Table4.C,4.C. Total grassland,Total area,kha,True
+True,*,wetland area,LULUCF,Table4.D,4.D. Total wetlands,Total area,kha,True
+True,*,settlement area,LULUCF,Table4.E,4.E.  Total settlements,Total area,kha,True
+True,*,other land area,LULUCF,Table4.F,4.F. Total other land,Total area,kha,True
+True,*,harvested wood products total,LULUCF,Table4.Gs1,4.G. TOTAL HWP,Net emissions/ removals,kt CO2,True
+True,*,national LULUCF GHG total,LULUCF,Table10s1,"4. Land use, land-use change and forestry",,kt CO2 equivalents (kt),True

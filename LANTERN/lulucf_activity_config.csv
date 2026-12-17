@@ -1,0 +1,104 @@
+ISO3,Component_ID,Activity_Table,Activity_Row,Activity_Column,Activity_Unit,Activity_Basis
+AUS,A1,Table4.A,4.A. Total forest land,Total area,kha,Reported category/soil area
+AUS,A2,Table4.A,4.A. Total forest land,Total area,kha,Reported category/soil area
+AUS,A3,Table4.A,4.A. Total forest land,Total area,kha,Reported category/soil area
+AUS,A4,Table4.A,4.A. Total forest land,Area of mineral soil,kha,Reported category/soil area
+AUS,A5,Table4.A,4.A. Total forest land,Area of organic soil,kha,Reported organic-soil area
+AUS,B1,Table4.B,4.B. Total cropland,Total area,kha,Reported category/soil area
+AUS,B2,Table4.B,4.B. Total cropland,Total area,kha,Reported category/soil area
+AUS,B3,Table4.B,4.B. Total cropland,Area of mineral soil,kha,Reported category/soil area
+AUS,B4,Table4.B,4.B. Total cropland,Area of organic soil,kha,Reported category/soil area
+AUS,C1,Table4.C,4.C. Total grassland,Total area,kha,Reported category/soil area
+AUS,C2,Table4.C,4.C. Total grassland,Total area,kha,Reported category/soil area
+AUS,C3,Table4.C,4.C. Total grassland,Area of mineral soil,kha,Reported category/soil area
+AUS,C4,Table4.C,4.C. Total grassland,Area of organic soil,kha,Reported category/soil area
+AUS,D1,Table4.D,4.D. Total wetlands,Total area,kha,Reported category/soil area
+AUS,D2,Table4.D,4.D. Total wetlands,Total area,kha,Reported category/soil area
+AUS,D3,Table4.D,4.D. Total wetlands,Area of mineral soil,kha,Reported category/soil area
+AUS,D4,Table4.D,4.D. Total wetlands,Area of organic soil,kha,Reported category/soil area
+AUS,E1,Table4.E,4.E.  Total settlements,Total area,kha,Reported category/soil area
+AUS,E2,Table4.E,4.E.  Total settlements,Total area,kha,Reported category/soil area
+AUS,E3,Table4.E,4.E.  Total settlements,Area of mineral soil,kha,Reported category/soil area
+AUS,E4,Table4.E,4.E.  Total settlements,Area of organic soil,kha,Reported category/soil area
+AUS,F1,Table4.F,4.F. Total other land,Total area,kha,Reported category/soil area
+AUS,F2,Table4.F,4.F. Total other land,Total area,kha,Reported category/soil area
+AUS,F3,Table4.F,4.F. Total other land,Area of mineral soil,kha,Reported category/soil area
+AUS,F4,Table4.F,4.F. Total other land,Area of organic soil,kha,Reported category/soil area
+AUS,Other_CO2,SUM_LAND_CATEGORIES,,Total area,kha,"National land-area proxy; effective intensity, not a process emission factor"
+CAN,A1,Table4.A,4.A. Total forest land,Total area,kha,Reported category/soil area
+CAN,A2,Table4.A,4.A. Total forest land,Total area,kha,Reported category/soil area
+CAN,A3,Table4.A,4.A. Total forest land,Total area,kha,Reported category/soil area
+CAN,A4,Table4.A,4.A. Total forest land,Area of mineral soil,kha,Reported category/soil area
+CAN,A5,Table4.A,4.A. Total forest land,Area of organic soil,kha,Reported category/soil area
+CAN,B1,Table4.B,4.B. Total cropland,Total area,kha,Reported category/soil area
+CAN,B2,Table4.B,4.B. Total cropland,Total area,kha,Reported category/soil area
+CAN,B3,Table4.B,4.B. Total cropland,Area of mineral soil,kha,Reported category/soil area
+CAN,B4,Table4.B,4.B. Total cropland,Area of organic soil,kha,Reported category/soil area
+CAN,C1,Table4.C,4.C. Total grassland,Total area,kha,Reported category/soil area
+CAN,C2,Table4.C,4.C. Total grassland,Total area,kha,Reported category/soil area
+CAN,C3,Table4.C,4.C. Total grassland,Area of mineral soil,kha,Reported category/soil area
+CAN,C4,Table4.C,4.C. Total grassland,Area of organic soil,kha,Reported category/soil area
+CAN,D1,Table4.D,4.D. Total wetlands,Total area,kha,Reported category/soil area
+CAN,D2,Table4.D,4.D. Total wetlands,Total area,kha,Reported category/soil area
+CAN,D3,Table4.D,4.D. Total wetlands,Area of mineral soil,kha,Reported category/soil area
+CAN,D4,Table4.D,4.D. Total wetlands,Area of organic soil,kha,Reported category/soil area
+CAN,E1,Table4.E,4.E.  Total settlements,Total area,kha,Reported category/soil area
+CAN,E2,Table4.E,4.E.  Total settlements,Total area,kha,Reported category/soil area
+CAN,E3,Table4.E,4.E.  Total settlements,Area of mineral soil,kha,Reported category/soil area
+CAN,E4,Table4.E,4.E.  Total settlements,Area of organic soil,kha,Reported category/soil area
+CAN,F1,Table4.F,4.F. Total other land,Total area,kha,Reported category/soil area
+CAN,F2,Table4.F,4.F. Total other land,Total area,kha,Reported category/soil area
+CAN,F3,Table4.F,4.F. Total other land,Area of mineral soil,kha,Reported category/soil area
+CAN,F4,Table4.F,4.F. Total other land,Area of organic soil,kha,Reported category/soil area
+CAN,Other_CO2,SUM_LAND_CATEGORIES,,Total area,kha,"National land-area proxy; effective intensity, not a process emission factor"
+RUS,A1,Table4.A,4.A. Total forest land,Total area,kha,Reported category/soil area
+RUS,A2,Table4.A,4.A. Total forest land,Total area,kha,Reported category/soil area
+RUS,A3,Table4.A,4.A. Total forest land,Total area,kha,Reported category/soil area
+RUS,A4,Table4.A,4.A. Total forest land,Area of mineral soil,kha,Reported category/soil area
+RUS,A5,Table4.A,4.A. Total forest land,Area of organic soil,kha,Reported category/soil area
+RUS,B1,Table4.B,4.B. Total cropland,Total area,kha,Reported category/soil area
+RUS,B2,Table4.B,4.B. Total cropland,Total area,kha,Reported category/soil area
+RUS,B3,Table4.B,4.B. Total cropland,Area of mineral soil,kha,Reported category/soil area
+RUS,B4,Table4.B,4.B. Total cropland,Area of organic soil,kha,Reported category/soil area
+RUS,C1,Table4.C,4.C. Total grassland,Total area,kha,Reported category/soil area
+RUS,C2,Table4.C,4.C. Total grassland,Total area,kha,Reported category/soil area
+RUS,C3,Table4.C,4.C. Total grassland,Area of mineral soil,kha,Reported category/soil area
+RUS,C4,Table4.C,4.C. Total grassland,Area of organic soil,kha,Reported category/soil area
+RUS,D1,Table4.D,4.D. Total wetlands,Total area,kha,Reported category/soil area
+RUS,D2,Table4.D,4.D. Total wetlands,Total area,kha,Reported category/soil area
+RUS,D3,Table4.D,4.D. Total wetlands,Area of mineral soil,kha,Reported category/soil area
+RUS,D4,Table4.D,4.D. Total wetlands,Area of organic soil,kha,Reported category/soil area
+RUS,E1,Table4.E,4.E.  Total settlements,Total area,kha,Reported category/soil area
+RUS,E2,Table4.E,4.E.  Total settlements,Total area,kha,Reported category/soil area
+RUS,E3,Table4.E,4.E.  Total settlements,Area of mineral soil,kha,Reported category/soil area
+RUS,E4,Table4.E,4.E.  Total settlements,Area of organic soil,kha,Reported category/soil area
+RUS,F1,Table4.F,4.F. Total other land,Total area,kha,Reported category/soil area
+RUS,F2,Table4.F,4.F. Total other land,Total area,kha,Reported category/soil area
+RUS,F3,Table4.F,4.F. Total other land,Area of mineral soil,kha,Reported category/soil area
+RUS,F4,Table4.F,4.F. Total other land,Area of organic soil,kha,Reported category/soil area
+RUS,Other_CO2,SUM_LAND_CATEGORIES,,Total area,kha,"National land-area proxy; effective intensity, not a process emission factor"
+TUR,A1,Table4.A,4.A. Total forest land,Total area,kha,Reported category/soil area
+TUR,A2,Table4.A,4.A. Total forest land,Total area,kha,Reported category/soil area
+TUR,A3,Table4.A,4.A. Total forest land,Total area,kha,Reported category/soil area
+TUR,A4,Table4.A,4.A. Total forest land,Area of mineral soil,kha,Reported category/soil area
+TUR,A5,Table4.A,4.A. Total forest land,Area of organic soil,kha,Reported category/soil area
+TUR,B1,Table4.B,4.B. Total cropland,Total area,kha,Reported category/soil area
+TUR,B2,Table4.B,4.B. Total cropland,Total area,kha,Reported category/soil area
+TUR,B3,Table4.B,4.B. Total cropland,Area of mineral soil,kha,Reported category/soil area
+TUR,B4,Table4.B,4.B. Total cropland,Area of organic soil,kha,Reported category/soil area
+TUR,C1,Table4.C,4.C. Total grassland,Total area,kha,Reported category/soil area
+TUR,C2,Table4.C,4.C. Total grassland,Total area,kha,Reported category/soil area
+TUR,C3,Table4.C,4.C. Total grassland,Area of mineral soil,kha,Reported category/soil area
+TUR,C4,Table4.C,4.C. Total grassland,Area of organic soil,kha,Reported category/soil area
+TUR,D1,Table4.D,4.D. Total wetlands,Total area,kha,Reported category/soil area
+TUR,D2,Table4.D,4.D. Total wetlands,Total area,kha,Reported category/soil area
+TUR,D3,Table4.D,4.D. Total wetlands,Area of mineral soil,kha,Reported category/soil area
+TUR,D4,Table4.D,4.D. Total wetlands,Area of organic soil,kha,Reported category/soil area
+TUR,E1,Table4.E,4.E.  Total settlements,Total area,kha,Reported category/soil area
+TUR,E2,Table4.E,4.E.  Total settlements,Total area,kha,Reported category/soil area
+TUR,E3,Table4.E,4.E.  Total settlements,Area of mineral soil,kha,Reported category/soil area
+TUR,E4,Table4.E,4.E.  Total settlements,Area of organic soil,kha,Reported category/soil area
+TUR,F1,Table4.F,4.F. Total other land,Total area,kha,Reported category/soil area
+TUR,F2,Table4.F,4.F. Total other land,Total area,kha,Reported category/soil area
+TUR,F3,Table4.F,4.F. Total other land,Area of mineral soil,kha,Reported category/soil area
+TUR,F4,Table4.F,4.F. Total other land,Area of organic soil,kha,Reported category/soil area
